@@ -20,8 +20,10 @@ Se o Android recusar por o desenvolvedor não ser verificado, instale por cabo U
 - O 3D e as imagens funcionam sem internet depois de instalado.
 - Conta e favoritos ainda não estão disponíveis.
 - Os modelos 3D se movem: articulações do esqueleto e dos músculos, mastigação, peristaltismo, respiração dos alvéolos, pulso da artéria, arrepio da pele. A chave abaixo do modelo liga e desliga.
+- Controle do óculos configurável em Ajustes → Controle do óculos: modelo do controle, função de cada botão (reconhecida apertando o botão) e velocidade do analógico.
+- Aba Referências: busca nos livros e artigos usados no app.
 
-Conferência do arquivo (SHA-256): `6b903256f9d409ce88be7384444fbaa13e8371652933f4d8ec9484db7a7d8c17`
+Conferência do arquivo (SHA-256): `aa650fe88224a2bfed3191e597a052fce1b6ca5292b0c02e253a9121b1a7ddf1`
 
 ## Créditos dos modelos 3D
 
