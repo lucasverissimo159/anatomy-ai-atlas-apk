@@ -21,9 +21,10 @@ Se o Android recusar por o desenvolvedor não ser verificado, instale por cabo U
 - Conta e favoritos ainda não estão disponíveis.
 - Os modelos 3D se movem: articulações do esqueleto e dos músculos, mastigação, peristaltismo, respiração dos alvéolos, pulso da artéria, arrepio da pele. A chave abaixo do modelo liga e desliga.
 - Controle do óculos configurável em Ajustes → Controle do óculos: modelo do controle, função de cada botão (reconhecida apertando o botão) e velocidade do analógico.
+- Controles tipo VR Box no Android: cada botão (A, B, C, D, gatilhos, até volume e voltar) é lido pelo próprio app, então dois botões não se confundem mais. Use "Reconhecer todos, um por vez" com o controle no modo @+B.
 - Aba Referências: busca nos livros e artigos usados no app.
 
-Conferência do arquivo (SHA-256): `aa650fe88224a2bfed3191e597a052fce1b6ca5292b0c02e253a9121b1a7ddf1`
+Conferência do arquivo (SHA-256): `d53ae4f200f7cd624099aa1856e1a24926065dcbc25697a4d797340f45105c06`
 
 ## Créditos dos modelos 3D
 
