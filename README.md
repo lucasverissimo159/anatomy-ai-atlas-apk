@@ -19,8 +19,9 @@ Se o Android recusar por o desenvolvedor não ser verificado, instale por cabo U
 - Antes de instalar a versão da Play Store, desinstale esta.
 - O 3D e as imagens funcionam sem internet depois de instalado.
 - Conta e favoritos ainda não estão disponíveis.
+- Os modelos 3D se movem: articulações do esqueleto e dos músculos, mastigação, peristaltismo, respiração dos alvéolos, pulso da artéria, arrepio da pele. A chave abaixo do modelo liga e desliga.
 
-Conferência do arquivo (SHA-256): `1636219b12d22fdff0d5e9791f7cb2a3b9e663f1d1f1c3107cf485c3c68eea71`
+Conferência do arquivo (SHA-256): `6b903256f9d409ce88be7384444fbaa13e8371652933f4d8ec9484db7a7d8c17`
 
 ## Créditos dos modelos 3D
 
