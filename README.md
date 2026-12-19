@@ -22,9 +22,10 @@ Se o Android recusar por o desenvolvedor não ser verificado, instale por cabo U
 - Os modelos 3D se movem: articulações do esqueleto e dos músculos, mastigação, peristaltismo, respiração dos alvéolos, pulso da artéria, arrepio da pele. A chave abaixo do modelo liga e desliga.
 - Controle do óculos configurável em Ajustes → Controle do óculos: modelo do controle, função de cada botão (reconhecida apertando o botão) e velocidade do analógico.
 - Controles tipo VR Box no Android: cada botão (A, B, C, D, gatilhos, até volume e voltar) é lido pelo próprio app, então dois botões não se confundem mais. Use "Reconhecer todos, um por vez" com o controle no modo @+B.
+- Trocar de sistema sem tirar o celular do óculos: botão "Sistemas" no menu de baixo. Escolha olhando para o nome ou com o analógico e o botão de selecionar; "Sair" fecha só a lista.
 - Aba Referências: busca nos livros e artigos usados no app.
 
-Conferência do arquivo (SHA-256): `d53ae4f200f7cd624099aa1856e1a24926065dcbc25697a4d797340f45105c06`
+Conferência do arquivo (SHA-256): `211dd4c62ceb9f36bfa2c860c8460d0441a2823eef0adad9c43df45f5ebd7ed3`
 
 ## Créditos dos modelos 3D
 
